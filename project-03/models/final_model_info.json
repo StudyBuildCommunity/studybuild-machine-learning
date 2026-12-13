@@ -1,0 +1,22 @@
+{
+  "optimizer_label": "Adagrad",
+  "optimizer": "Adagrad",
+  "optimizer_kwargs": {},
+  "learning_rate": 0.06,
+  "epochs": 28,
+  "primary_seed": 100,
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "val_accuracy_per_seed": {
+    "100": 0.9496,
+    "101": 0.9427,
+    "102": 0.9415
+  },
+  "val_accuracy_mean": 0.9446090459823608,
+  "val_accuracy_std": 0.00439153298901401,
+  "model_path": "/kaggle/working/studybuild-machine-learning/project-03/results/final_model.keras",
+  "note": "Hyper-parameters were chosen on the validation split, so these scores are slightly optimistic. The unbiased estimate comes from the test split (Phase 5)."
+}

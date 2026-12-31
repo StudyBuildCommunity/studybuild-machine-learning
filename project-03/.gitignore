@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.idea
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset
+data/*
+!data/README.md
+
+# Environment files
+.env
+
+# Results
+results/*
+!results/figures
+!results/phase3_all_results.csv
+!results/experiment_results.md
